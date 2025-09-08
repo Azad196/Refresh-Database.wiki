@@ -1,4 +1,4 @@
-# Lets try refreshing database or you can say restore database from server1/vm1 to server2/vm2.
+# Lets perform refresh database or Restore database from server1/vm1 to server2/vm2.
 
 **VM1 - Azad**
 
@@ -71,7 +71,7 @@
 
 # In VM2,
 
-## Step 1: Create directory name '/u01'.
+## Step 1: Create directory name '/u02'.
 
 <img width="372" height="25" alt="image" src="https://github.com/user-attachments/assets/1640abf7-9c4a-49be-9e35-d3b072eefc79" />
 
@@ -89,11 +89,11 @@
 
 ## Step 2: Set pre-requisite for 19c oracle
 
-Already done!
+**Already done!**
 
 ## Step 3: Install oracle 19c software
 
-Already done!
+**Already done!**
 
 ## Step 4: Create environment by using Vi editor.
 
