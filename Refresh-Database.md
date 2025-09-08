@@ -71,5 +71,118 @@
 
 # In VM2,
 
+## Step 1: Create directory name '/u01'.
 
+<img width="372" height="25" alt="image" src="https://github.com/user-attachments/assets/1640abf7-9c4a-49be-9e35-d3b072eefc79" />
+
+**Copy backup files from shared folder to this new directory '/u02'.**
+
+<img width="1086" height="250" alt="image" src="https://github.com/user-attachments/assets/3edff822-da17-48d6-b987-4a69bc3ad2f0" />
+
+**Now, lets give the ownership and permission to 'u02'.**
+
+<img width="722" height="53" alt="image" src="https://github.com/user-attachments/assets/5273436f-f2ea-4a26-9545-09e346a670a2" />
+
+**To verify,**
+
+<img width="678" height="127" alt="image" src="https://github.com/user-attachments/assets/ea5e7f31-48e3-4a7d-b1be-0611e59f56c0" />
+
+## Step 2: Set pre-requisite for 19c oracle
+
+Already done!
+
+## Step 3: Install oracle 19c software
+
+Already done!
+
+## Step 4: Create environment by using Vi editor.
+
+<img width="467" height="32" alt="image" src="https://github.com/user-attachments/assets/2a0f884b-69ac-4799-993d-b0593729d54d" />
+
+<img width="876" height="632" alt="image" src="https://github.com/user-attachments/assets/fc8b06c0-77a0-40a2-b40a-6c3a874baf36" />
+
+
+## Step 5: Set environment.
+
+<img width="536" height="77" alt="image" src="https://github.com/user-attachments/assets/d1e872fb-aaa0-45dd-9d70-2f70d0f87790" />
+
+## Step 6: Restore spfile from backup file by using RMAN.
+
+<img width="942" height="252" alt="image" src="https://github.com/user-attachments/assets/f1e32348-53d7-45c7-82e8-f5a1c4822a9f" />
+
+<img width="1111" height="367" alt="image" src="https://github.com/user-attachments/assets/8b20207c-f764-4e53-b76e-e9b18f57e9e4" />
+
+<img width="1372" height="305" alt="image" src="https://github.com/user-attachments/assets/e3d23838-a3f6-40b7-8d50-79276680d6e6" />
+
+## Step 7: Create pfile from spfile as well as create directories of adump, control01 and control02
+
+### In Terminal-2
+
+<img width="862" height="511" alt="image" src="https://github.com/user-attachments/assets/07ffc09c-121b-4296-9195-d737efa18f14" />
+
+**Go to dbs location and look for 'initprod.ora'**
+
+<img width="793" height="448" alt="image" src="https://github.com/user-attachments/assets/93a8d534-8e84-4657-b110-072065650c94" />
+
+**Now, we can get the paths of adump and control files.**
+
+<img width="487" height="28" alt="image" src="https://github.com/user-attachments/assets/af0ec7d1-8a5a-49db-8315-a7c72856b443" />
+
+<img width="1637" height="132" alt="image" src="https://github.com/user-attachments/assets/4aad44db-8cf8-4aac-a4a3-b6cfae7d31ee" />
+
+
+**We can now create directories for these files.**
+
+<img width="1622" height="28" alt="image" src="https://github.com/user-attachments/assets/33af9232-9aab-49b3-bf62-5aee6d789d6e" />
+
+## Step 8: Shutdown the temporary instance which was created by RMAN.
+
+<img width="326" height="131" alt="image" src="https://github.com/user-attachments/assets/19e383d2-6710-4f93-b45e-c6a15404c067" />
+
+## Step 9: Startup nomount, it will starts from our spfile.
+
+<img width="563" height="331" alt="image" src="https://github.com/user-attachments/assets/6d99b298-a60a-4268-b9cb-61af405e1f66" />
+
+## Step 10: Restore control files from backup location.
+
+<img width="1121" height="333" alt="image" src="https://github.com/user-attachments/assets/33bd694e-c29c-45c6-9bb1-8feafcd3e7e6" />
+
+## Step 11: Alter the database in MOUNT mode.
+
+<img width="360" height="152" alt="image" src="https://github.com/user-attachments/assets/2252c56e-5bc1-4a18-855a-cefff5e2a144" />
+
+## Step 12: Start the Catalog with '/u02', to update the respository.
+
+<img width="987" height="641" alt="image" src="https://github.com/user-attachments/assets/f7bb9a0b-831f-4b96-9771-04148bebd28e" />
+
+## Step 13: Restore the database.
+
+<img width="1522" height="510" alt="image" src="https://github.com/user-attachments/assets/bc730da1-ad67-4e24-bf6a-e0d983ecef78" />
+
+## Step 14: Recover the database.
+
+<img width="1622" height="653" alt="image" src="https://github.com/user-attachments/assets/0c8b5580-c176-46f2-9991-294d1af3782b" />
+
+## Step 15: Now, alter database to OPEN mode by resetting logs.
+
+<img width="445" height="128" alt="image" src="https://github.com/user-attachments/assets/7da36ab7-de2d-44c3-ae2a-d23fab78c707" />
+
+**This covers all the steps to restore database from one VM1 to another VM2.**
+
+**To verify,**
+
+<img width="870" height="586" alt="image" src="https://github.com/user-attachments/assets/86a2ecb9-c335-416c-a51f-8101d402c366" />
+
+
+# One more thing, we have already created backup of password file of PROD database.
+
+**Lets copy that password file to dbs location.**
+
+<img width="1073" height="197" alt="image" src="https://github.com/user-attachments/assets/5e3bb4a5-99c2-4d04-b607-fbbf427bc3a3" />
+
+<img width="1007" height="27" alt="image" src="https://github.com/user-attachments/assets/eb754cb1-3c05-47fe-98d0-a4d85061e10d" />
+
+**To verify,**
+
+<img width="851" height="501" alt="image" src="https://github.com/user-attachments/assets/b02b9c81-08b2-4b77-bb17-a4e9e1a37994" />
 
