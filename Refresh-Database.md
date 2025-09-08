@@ -1,6 +1,7 @@
 # Lets try refreshing database or you can say restore database from server1/vm1 to server2/vm2.
 
 VM1 - Azad
+
 VM2 - oracle96
 
 ## In VM1
