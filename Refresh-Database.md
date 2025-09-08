@@ -1,8 +1,8 @@
 # Lets try refreshing database or you can say restore database from server1/vm1 to server2/vm2.
 
-VM1 - Azad
+**VM1 - Azad**
 
-VM2 - oracle96
+**VM2 - oracle96**
 
 ## In VM1
 
@@ -18,4 +18,8 @@ VM2 - oracle96
 **only ORCL in VM2.**
 
 **So, lets restore PROD from VM1 to VM2.**
+
+# In VM1 
+
+## We need to take backup of PROD database with archivelogs
 
