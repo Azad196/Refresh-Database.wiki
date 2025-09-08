@@ -21,5 +21,14 @@
 
 # In VM1 
 
-## We need to take backup of PROD database with archivelogs
+## Step 1: We need to take backup of PROD database with archivelogs
 
+<img width="626" height="86" alt="image" src="https://github.com/user-attachments/assets/2f1e5024-40f5-4853-91b9-0473c189bd93" />
+
+<img width="1007" height="211" alt="image" src="https://github.com/user-attachments/assets/21af1512-3320-4db4-bd37-6b1b3f95c3fd" />
+
+<img width="886" height="780" alt="image" src="https://github.com/user-attachments/assets/762438f8-b1f4-4bf3-a487-128017287740" />
+
+**To verify the backup files.**
+
+<img width="857" height="256" alt="image" src="https://github.com/user-attachments/assets/5c804ccc-9551-4a6c-a284-db2c6ceb0353" />
