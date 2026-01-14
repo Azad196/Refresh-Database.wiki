@@ -151,7 +151,7 @@
 
 <img width="360" height="152" alt="image" src="https://github.com/user-attachments/assets/2252c56e-5bc1-4a18-855a-cefff5e2a144" />
 
-## Step 12: Start the Catalog with '/u02', to update the respository.
+## Step 12: Start the Catalog with '/u02', to update the backup respository.
 
 <img width="987" height="641" alt="image" src="https://github.com/user-attachments/assets/f7bb9a0b-831f-4b96-9771-04148bebd28e" />
 
